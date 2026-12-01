@@ -1,0 +1,294 @@
+name: Alfamo Suberb3D Fireplace
+products:
+  - id: bff9fe5c9381bd8f45ugyv
+    manufacturer: Alfamo
+    model: Suberb3D
+entities:
+  - entity: climate
+    translation_key: fireplace
+    icon: "mdi:fireplace"
+    dps:
+      - id: 1
+        type: boolean
+        name: hvac_mode
+        mapping:
+          - dps_val: false
+            value: "off"
+          - dps_val: true
+            value: "heat"
+      - id: 2
+        type: integer
+        name: temperature
+        range:
+          min: 20
+          max: 31
+      - id: 3
+        type: integer
+        name: current_temperature
+      - id: 13
+        type: string
+        name: temperature_unit
+        mapping:
+          - dps_val: "c"
+            value: "C"
+          - dps_val: "f"
+            value: "F"
+        optional: true
+      - id: 14
+        type: integer
+        name: target_temperature_high
+        range:
+          min: 68
+          max: 90
+        step: 2
+        optional: true
+      - id: 103
+        type: boolean
+        name: preset_mode
+        mapping:
+          - dps_val: true
+            value: "Flame only"
+          - dps_val: false
+            value: "Heat enabled"
+
+  - entity: select
+    name: Heat level
+    icon: "mdi:radiator"
+    category: config
+    dps:
+      - id: 5
+        type: string
+        name: option
+        mapping:
+          - dps_val: "H0"
+            value: "Off"
+          - dps_val: "H1"
+            value: "Low"
+          - dps_val: "H2"
+            value: "High"
+
+  - entity: select
+    translation_key: timer
+    icon: "mdi:timer"
+    category: config
+    dps:
+      - id: 19
+        type: string
+        name: option
+        mapping:
+          - dps_val: "cancel"
+            value: "cancel"
+          - dps_val: "30"
+            value: "30m"
+          - dps_val: "1H"
+            value: "1h"
+          - dps_val: "2H"
+            value: "2h"
+          - dps_val: "3H"
+            value: "3h"
+          - dps_val: "4H"
+            value: "4h"
+          - dps_val: "5H"
+            value: "5h"
+          - dps_val: "6H"
+            value: "6h"
+          - dps_val: "7H"
+            value: "7h"
+          - dps_val: "8H"
+            value: "8h"
+
+  - entity: select
+    name: Flame brightness
+    icon: "mdi:brightness-6"
+    category: config
+    dps:
+      - id: 102
+        type: string
+        name: option
+        mapping:
+          - dps_val: "F0"
+            value: "0%"
+          - dps_val: "F1"
+            value: "25%"
+          - dps_val: "F2"
+            value: "50%"
+          - dps_val: "F3"
+            value: "75%"
+          - dps_val: "F4"
+            value: "100%"
+
+  - entity: select
+    name: Flame color
+    icon: "mdi:fire"
+    category: config
+    dps:
+      - id: 101
+        type: string
+        name: option
+        mapping:
+          - dps_val: "1"
+            value: "Orange red"
+          - dps_val: "2"
+            value: "Yellow"
+          - dps_val: "3"
+            value: "Blue"
+          - dps_val: "4"
+            value: "Orange"
+          - dps_val: "5"
+            value: "Green"
+          - dps_val: "6"
+            value: "Pink"
+          - dps_val: "7"
+            value: "Purple"
+          - dps_val: "8"
+            value: "Red"
+          - dps_val: "9"
+            value: "Azure"
+          - dps_val: "10"
+            value: "Purple Red"
+          - dps_val: "11"
+            value: "Yellow Green"
+          - dps_val: "12"
+            value: "Ice Blue"
+          - dps_val: "13"
+            value: "Magenta"
+          - dps_val: "14"
+            value: "Mid-Spring Green"
+          - dps_val: "15"
+            value: "Cyan"
+
+  - entity: select
+    name: Flame speed
+    icon: "mdi:speedometer"
+    category: config
+    dps:
+      - id: 108
+        type: string
+        name: option
+        mapping:
+          - dps_val: "1"
+            value: "1"
+          - dps_val: "2"
+            value: "2"
+          - dps_val: "3"
+            value: "3"
+
+  - entity: select
+    name: Ember bed brightness
+    icon: "mdi:brightness-6"
+    category: config
+    dps:
+      - id: 105
+        type: string
+        name: option
+        mapping:
+          - dps_val: "L0"
+            value: "Off"
+          - dps_val: "L1"
+            value: "Cycle"
+          - dps_val: "L2"
+            value: "40%"
+          - dps_val: "L3"
+            value: "60%"
+          - dps_val: "L4"
+            value: "80%"
+          - dps_val: "L5"
+            value: "100%"
+
+  - entity: select
+    name: Ember bed color
+    icon: "mdi:campfire"
+    category: config
+    dps:
+      - id: 104
+        type: string
+        name: option
+        mapping:
+          - dps_val: "1"
+            value: "Orange red"
+          - dps_val: "2"
+            value: "Yellow"
+          - dps_val: "3"
+            value: "Blue"
+          - dps_val: "4"
+            value: "Orange"
+          - dps_val: "5"
+            value: "Green"
+          - dps_val: "6"
+            value: "Pink"
+          - dps_val: "7"
+            value: "Purple"
+          - dps_val: "8"
+            value: "Red"
+          - dps_val: "9"
+            value: "Azure"
+          - dps_val: "10"
+            value: "Purple Red"
+          - dps_val: "11"
+            value: "Yellow Green"
+          - dps_val: "12"
+            value: "Ice Blue"
+          - dps_val: "13"
+            value: "Magenta"
+          - dps_val: "14"
+            value: "Mid-Spring Green"
+          - dps_val: "15"
+            value: "Cyan"
+
+  - entity: select
+    name: Bottom light color
+    icon: "mdi:border-bottom-variant"
+    category: config
+    dps:
+      - id: 107
+        type: string
+        name: option
+        mapping:
+          - dps_val: "1"
+            value: "Orange red"
+          - dps_val: "2"
+            value: "Yellow"
+          - dps_val: "3"
+            value: "Blue"
+          - dps_val: "4"
+            value: "Orange"
+          - dps_val: "5"
+            value: "Green"
+          - dps_val: "6"
+            value: "Pink"
+          - dps_val: "7"
+            value: "Purple"
+          - dps_val: "8"
+            value: "Red"
+          - dps_val: "9"
+            value: "Azure"
+          - dps_val: "10"
+            value: "Purple Red"
+          - dps_val: "11"
+            value: "Yellow Green"
+          - dps_val: "12"
+            value: "Ice Blue"
+          - dps_val: "13"
+            value: "Magenta"
+          - dps_val: "14"
+            value: "Mid-Spring Green"
+          - dps_val: "15"
+            value: "Cyan"
+
+  - entity: select
+    name: Sound volume
+    icon: "mdi:volume-high"
+    category: config
+    dps:
+      - id: 110
+        type: string
+        name: option
+        mapping:
+          - dps_val: "0"
+            value: "Mute"
+          - dps_val: "1"
+            value: "Level 1"
+          - dps_val: "2"
+            value: "Level 2"
+          - dps_val: "3"
+            value: "Level 3"
